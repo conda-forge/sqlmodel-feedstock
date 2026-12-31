@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sqlmodel
-  version: "0.0.64"
+  version: "0.0.67"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/sqlmodel-${{ version }}.tar.gz
-  sha256: f60b792b803f058151e4e3c83119214c790f6c3845dea299d0d7b58207953d9c
+  sha256: 5ac09b778f1c6d80a83b8c5e8b271be2718266cdf3dcac83bf895d74fba0a694
 
 build:
   number: 0
@@ -25,7 +25,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - sqlalchemy >=2.0.14,<2.2.0
-    - pydantic >=2.11.0
+    - pydantic >=2.12.4
     - typing_extensions >=4.5.0
 tests:
   - python:
