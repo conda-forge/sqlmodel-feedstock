@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: sqlmodel
-  version: "0.0.68"
+  version: "0.0.69"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/sqlmodel-${{ version }}.tar.gz
-  sha256: 9da3a3b1b869fb659d59aacbf3ac9902daccc06e6331f984079ce9902189e036
+  sha256: 28470de11207e62ce600bb7709076668e355a1c6e44c451f67aec64c0608aff4
 
 build:
   number: 0
